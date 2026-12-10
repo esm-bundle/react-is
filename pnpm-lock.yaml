@@ -1,7 +1,7 @@
 lockfileVersion: 5.4
 
 specifiers:
-  '@rollup/plugin-node-resolve': 16.0.3
+  '@rollup/plugin-node-resolve': 16.1.0
   '@rollup/plugin-replace': 6.0.3
   '@rollup/plugin-terser': 1.1.0
   concurrently: 9.2.5
@@ -20,7 +20,7 @@ specifiers:
   rollup: 2.80.0
 
 devDependencies:
-  '@rollup/plugin-node-resolve': 16.0.3_rollup@2.80.0
+  '@rollup/plugin-node-resolve': 16.1.0_rollup@2.80.0
   '@rollup/plugin-replace': 6.0.3_rollup@2.80.0
   '@rollup/plugin-terser': 1.1.0_rollup@2.80.0
   concurrently: 9.2.5
@@ -1046,16 +1046,16 @@ packages:
       rollup: 2.80.0
     dev: true
 
-  /@rollup/plugin-node-resolve/16.0.3_rollup@2.80.0:
-    resolution: {integrity: sha512-lUYM3UBGuM93CnMPG1YocWu7X802BrNF3jW2zny5gQyLQgRFJhV1Sq0Zi74+dh/6NBx1DxFC4b4GXg9wUCG5Qg==}
+  /@rollup/plugin-node-resolve/16.1.0_rollup@2.80.0:
+    resolution: {integrity: sha512-5/xBzTRevUxt3oWxHfRHYwjBAy+vzGascjYEi0y0BfpBAKjMM2FWOf6GIvoLg5mMdtJqxgDUINAnoUv2goxxLA==}
     engines: {node: '>=14.0.0'}
     peerDependencies:
-      rollup: ^2.78.0||^3.0.0||^4.0.0
+      rollup: ^2.78.0||^3.0.0||^4.0.0||^5.0.0
     peerDependenciesMeta:
       rollup:
         optional: true
     dependencies:
-      '@rollup/pluginutils': 5.0.2_rollup@2.80.0
+      '@rollup/pluginutils': 5.6.0_rollup@2.80.0
       '@types/resolve': 1.20.2
       deepmerge: 4.2.2
       is-module: 1.0.0
@@ -1130,6 +1130,21 @@ packages:
       '@types/estree': 1.0.0
       estree-walker: 2.0.2
       picomatch: 2.3.1
+      rollup: 2.80.0
+    dev: true
+
+  /@rollup/pluginutils/5.6.0_rollup@2.80.0:
+    resolution: {integrity: sha512-sHGIxCuydUbd2Rr3eg5TQqXSIA5Gi7esaC0T+v1Wr4n2jbJMXb9r133pRajV+5HM3dgr0bJIQQPO6ZxXabFTYQ==}
+    engines: {node: '>=14.0.0'}
+    peerDependencies:
+      rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0||^5.0.0
+    peerDependenciesMeta:
+      rollup:
+        optional: true
+    dependencies:
+      '@types/estree': 1.0.0
+      estree-walker: 2.0.2
+      picomatch: 4.0.5
       rollup: 2.80.0
     dev: true
 
